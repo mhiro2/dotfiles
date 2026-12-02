@@ -52,7 +52,6 @@ yq = "latest"
 
 "cargo:selene" = "latest"
 
-"github:k1LoW/git-wt" = "latest"
 "github:pamburus/hl" = "latest"
 "github:tomasz-tomczyk/crit" = "latest"
 "github:backnotprop/plannotator" = "latest"

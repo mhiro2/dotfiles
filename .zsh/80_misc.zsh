@@ -20,6 +20,3 @@ case "${TERM}" in
     add-zsh-hook precmd zsh-set-terminal-title
     ;;
 esac
-
-# git-wt
-eval "$(git wt --init zsh)"
